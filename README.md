@@ -1,4 +1,9 @@
 # LibreEcho UI
+<!-- ressl-badges -->
+[![CI](https://github.com/ressl/LibreEcho-UI/actions/workflows/checks.yml/badge.svg)](https://github.com/ressl/LibreEcho-UI/actions/workflows/checks.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![C](https://img.shields.io/badge/C-A8B9CC)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 LibreEcho UI is the browser control centre and native service layer for LibreEcho on Amazon Echo Gen 2-class hardware. It contains:
 
