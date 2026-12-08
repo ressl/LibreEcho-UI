@@ -347,3 +347,11 @@ Public image builds must use a credential-free Wi-Fi profile and receive user-sp
 - [`LICENSE`](LICENSE) — source license
 
 Hardware acceptance, image provenance, OTA publication, flashing, slot confirmation, and rollback evidence belong in the product/build repositories and their release records, not in this UI source README.
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
